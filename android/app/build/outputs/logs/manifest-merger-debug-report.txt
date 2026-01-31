@@ -1,0 +1,397 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:2:1-37:12
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\Tomaz\.gradle\caches\transforms-3\79809b75ca2f0013d1739152d78e34bd\transformed\jetified-viewbinding-8.2.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\5c718f8393bf32150902c79f90843cf0\transformed\navigation-common-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\7229cd8fc746e525026e78b1959947b8\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\316c40d3e9ca980b37d3d4be0d5b7658\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\0f06d5b7afd961a2726f26b67a9fcae6\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\25f2f11da25df7e39b69df6d92fc830e\transformed\navigation-fragment-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\a649c45678d41395677c8fc04a11cbad\transformed\navigation-fragment-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\0ab1909a4be246e2357d1294024fbaec\transformed\navigation-ui-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\ac9935761974f48f38a581bb3d2d23b5\transformed\navigation-ui-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Tomaz\.gradle\caches\transforms-3\eda1e774c0f553359a7454045b76bd5c\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Tomaz\.gradle\caches\transforms-3\dc410120b9559c7e13a8fa643a08813f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Tomaz\.gradle\caches\transforms-3\93942baa5d9f7aaf5f8522e8ad5f0dbe\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.preference:preference-ktx:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\a60c800090ff236c9fd74a6cbf466140\transformed\jetified-preference-ktx-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\af1f7e48cac39fa343b6e189d32670aa\transformed\preference-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Tomaz\.gradle\caches\transforms-3\b1ddf2622883fe527777886760efcd28\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Tomaz\.gradle\caches\transforms-3\944b7e87f6a1a1855049e7a12e78f7ab\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Tomaz\.gradle\caches\transforms-3\696213547048e8d37e93696cc386a98b\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\31019ecd022a723a8033f2723c0ed8e9\transformed\fragment-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\a9efb0714b66dd9b2f217bcb8759d9b1\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\Tomaz\.gradle\caches\transforms-3\a37c65445fc781062072ece5f4c8084b\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Tomaz\.gradle\caches\transforms-3\0d7ebd3450ac6b225aa0c6a155c239e2\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\53ea5af1c65e494d56bec7c2b93b4da5\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\c977044278be646c93c7b9bcdbaa47ce\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\24119b62095878d1928712d5ef2d0568\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\61d615a976b78831ff4aa0c42cfabc9f\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\7b13dc39a005df8ea0455a0327249aba\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\13b444d0d7f408d8f0445d51276ef90b\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\74fbc87f162745dc65f718de5a005a12\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\9c2ec2e1e32fc02ea7ba685546e9daa7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\1bd10dd69f19ed93bf3c944446ed044f\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\787b6f03b5f5dd177602871ff4cce2e8\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\74b7e67b9bb4ca54841eba66e0605aed\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5b8bd14ce86de301ce314fa28e28b018\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f5ff66f303a1fb274a6d9c1cd30b1648\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\914699772a3318637c193326125999cc\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f6d8a4ae17c758bf5e1339ad6f37d9d3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\36ac8cd3dc60eff5bbc73d2fbce25605\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f808716fa31c756da072603a211f6153\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75e59ea12dc4c38728112d8e04758fb5\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\81a23dafa540fb6fb5f28a9c6583404e\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\e5ec4fe824ba1757e9ec0b8bfb5a15b2\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\Tomaz\.gradle\caches\transforms-3\03d58a7a8c943dd3f750beea6ed61c15\transformed\transition-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\0ce043d6488da9b5c0675fea2e6b7b16\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\f31ec7d1a0d3ead70a4e90bd71c6b544\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\97199925414145cc95a11ae94ef49a7d\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\e08a711507521a7d2a47c15b394a5217\transformed\jetified-lifecycle-livedata-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\b454934cee93678f4ee381c434d1f7cb\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\Tomaz\.gradle\caches\transforms-3\5f29811d0c835a15c6cb960bc80bd251\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\56545f51ab14ed1915c81ff26b2ba668\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\6d689c7085e723d2351664a05595856d\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5420e7798e89edb16f49ba0e143fac3d\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\887e48aa02a845d4e67017898841d6b8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\e71c1d4b003b84eadb01ef9b96ef5de1\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\4812bbc203f47348d55cbc0558e08c87\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\4d97ab5b4450bd24527543fc28cda95f\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\d3d311f2088bba6ec4b06ecb78789832\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\bb56b024af6b960041484b68d663db96\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\19159d1e060e3ffac893e1b54426a624\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\7b08f0ec1750b31c770dd0ad704f06bd\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:5:22-76
+application
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:7:5-35:19
+INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:7:5-35:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Tomaz\.gradle\caches\transforms-3\eda1e774c0f553359a7454045b76bd5c\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Tomaz\.gradle\caches\transforms-3\eda1e774c0f553359a7454045b76bd5c\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Tomaz\.gradle\caches\transforms-3\dc410120b9559c7e13a8fa643a08813f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Tomaz\.gradle\caches\transforms-3\dc410120b9559c7e13a8fa643a08813f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\887e48aa02a845d4e67017898841d6b8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\887e48aa02a845d4e67017898841d6b8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\e71c1d4b003b84eadb01ef9b96ef5de1\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\e71c1d4b003b84eadb01ef9b96ef5de1\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:11:9-35
+	android:label
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:10:9-41
+	android:allowBackup
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:9:9-35
+	android:theme
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:12:9-45
+	android:usesCleartextTraffic
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:13:9-44
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:8:9-43
+activity#com.example.mqttota.ui.settings.SettingsActivity
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:15:9-19:61
+	android:parentActivityName
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:19:13-58
+	android:label
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:18:13-45
+	android:exported
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:17:13-37
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:16:13-57
+activity#com.example.mqttota.ui.login.LoginActivity
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:21:9-24:64
+	android:exported
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:23:13-37
+	android:theme
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:24:13-61
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:22:13-51
+activity#com.example.mqttota.ui.MainActivity
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:26:9-34:20
+	android:exported
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:28:13-36
+	android:theme
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:29:13-49
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:27:13-44
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:30:13-33:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:31:17-69
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:31:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:32:17-77
+	android:name
+		ADDED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml:32:27-74
+uses-sdk
+INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\Tomaz\.gradle\caches\transforms-3\79809b75ca2f0013d1739152d78e34bd\transformed\jetified-viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.2] C:\Users\Tomaz\.gradle\caches\transforms-3\79809b75ca2f0013d1739152d78e34bd\transformed\jetified-viewbinding-8.2.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\5c718f8393bf32150902c79f90843cf0\transformed\navigation-common-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\5c718f8393bf32150902c79f90843cf0\transformed\navigation-common-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\7229cd8fc746e525026e78b1959947b8\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\7229cd8fc746e525026e78b1959947b8\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\316c40d3e9ca980b37d3d4be0d5b7658\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\316c40d3e9ca980b37d3d4be0d5b7658\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\0f06d5b7afd961a2726f26b67a9fcae6\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\0f06d5b7afd961a2726f26b67a9fcae6\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\25f2f11da25df7e39b69df6d92fc830e\transformed\navigation-fragment-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\25f2f11da25df7e39b69df6d92fc830e\transformed\navigation-fragment-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\a649c45678d41395677c8fc04a11cbad\transformed\navigation-fragment-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\a649c45678d41395677c8fc04a11cbad\transformed\navigation-fragment-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\0ab1909a4be246e2357d1294024fbaec\transformed\navigation-ui-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\0ab1909a4be246e2357d1294024fbaec\transformed\navigation-ui-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\ac9935761974f48f38a581bb3d2d23b5\transformed\navigation-ui-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.6] C:\Users\Tomaz\.gradle\caches\transforms-3\ac9935761974f48f38a581bb3d2d23b5\transformed\navigation-ui-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Tomaz\.gradle\caches\transforms-3\eda1e774c0f553359a7454045b76bd5c\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\Tomaz\.gradle\caches\transforms-3\eda1e774c0f553359a7454045b76bd5c\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Tomaz\.gradle\caches\transforms-3\dc410120b9559c7e13a8fa643a08813f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Tomaz\.gradle\caches\transforms-3\dc410120b9559c7e13a8fa643a08813f\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Tomaz\.gradle\caches\transforms-3\93942baa5d9f7aaf5f8522e8ad5f0dbe\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\Tomaz\.gradle\caches\transforms-3\93942baa5d9f7aaf5f8522e8ad5f0dbe\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.preference:preference-ktx:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\a60c800090ff236c9fd74a6cbf466140\transformed\jetified-preference-ktx-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference-ktx:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\a60c800090ff236c9fd74a6cbf466140\transformed\jetified-preference-ktx-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\af1f7e48cac39fa343b6e189d32670aa\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\af1f7e48cac39fa343b6e189d32670aa\transformed\preference-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Tomaz\.gradle\caches\transforms-3\b1ddf2622883fe527777886760efcd28\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\Tomaz\.gradle\caches\transforms-3\b1ddf2622883fe527777886760efcd28\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Tomaz\.gradle\caches\transforms-3\944b7e87f6a1a1855049e7a12e78f7ab\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\Tomaz\.gradle\caches\transforms-3\944b7e87f6a1a1855049e7a12e78f7ab\transformed\recyclerview-1.3.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Tomaz\.gradle\caches\transforms-3\696213547048e8d37e93696cc386a98b\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\Tomaz\.gradle\caches\transforms-3\696213547048e8d37e93696cc386a98b\transformed\jetified-viewpager2-1.1.0-beta02\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\31019ecd022a723a8033f2723c0ed8e9\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\31019ecd022a723a8033f2723c0ed8e9\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\a9efb0714b66dd9b2f217bcb8759d9b1\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\a9efb0714b66dd9b2f217bcb8759d9b1\transformed\jetified-fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\Tomaz\.gradle\caches\transforms-3\a37c65445fc781062072ece5f4c8084b\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\Tomaz\.gradle\caches\transforms-3\a37c65445fc781062072ece5f4c8084b\transformed\jetified-activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Tomaz\.gradle\caches\transforms-3\0d7ebd3450ac6b225aa0c6a155c239e2\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\Tomaz\.gradle\caches\transforms-3\0d7ebd3450ac6b225aa0c6a155c239e2\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\53ea5af1c65e494d56bec7c2b93b4da5\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\53ea5af1c65e494d56bec7c2b93b4da5\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\c977044278be646c93c7b9bcdbaa47ce\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\c977044278be646c93c7b9bcdbaa47ce\transformed\jetified-emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\24119b62095878d1928712d5ef2d0568\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\24119b62095878d1928712d5ef2d0568\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\61d615a976b78831ff4aa0c42cfabc9f\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Tomaz\.gradle\caches\transforms-3\61d615a976b78831ff4aa0c42cfabc9f\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\7b13dc39a005df8ea0455a0327249aba\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\7b13dc39a005df8ea0455a0327249aba\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\13b444d0d7f408d8f0445d51276ef90b\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\13b444d0d7f408d8f0445d51276ef90b\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\74fbc87f162745dc65f718de5a005a12\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\74fbc87f162745dc65f718de5a005a12\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\9c2ec2e1e32fc02ea7ba685546e9daa7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\9c2ec2e1e32fc02ea7ba685546e9daa7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\1bd10dd69f19ed93bf3c944446ed044f\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\1bd10dd69f19ed93bf3c944446ed044f\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\787b6f03b5f5dd177602871ff4cce2e8\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\787b6f03b5f5dd177602871ff4cce2e8\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\74b7e67b9bb4ca54841eba66e0605aed\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\74b7e67b9bb4ca54841eba66e0605aed\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5b8bd14ce86de301ce314fa28e28b018\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5b8bd14ce86de301ce314fa28e28b018\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f5ff66f303a1fb274a6d9c1cd30b1648\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f5ff66f303a1fb274a6d9c1cd30b1648\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\914699772a3318637c193326125999cc\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\914699772a3318637c193326125999cc\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f6d8a4ae17c758bf5e1339ad6f37d9d3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f6d8a4ae17c758bf5e1339ad6f37d9d3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\36ac8cd3dc60eff5bbc73d2fbce25605\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\36ac8cd3dc60eff5bbc73d2fbce25605\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f808716fa31c756da072603a211f6153\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\f808716fa31c756da072603a211f6153\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75e59ea12dc4c38728112d8e04758fb5\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75e59ea12dc4c38728112d8e04758fb5\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\81a23dafa540fb6fb5f28a9c6583404e\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\81a23dafa540fb6fb5f28a9c6583404e\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\e5ec4fe824ba1757e9ec0b8bfb5a15b2\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Tomaz\.gradle\caches\transforms-3\e5ec4fe824ba1757e9ec0b8bfb5a15b2\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\Tomaz\.gradle\caches\transforms-3\03d58a7a8c943dd3f750beea6ed61c15\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\Tomaz\.gradle\caches\transforms-3\03d58a7a8c943dd3f750beea6ed61c15\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\0ce043d6488da9b5c0675fea2e6b7b16\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\0ce043d6488da9b5c0675fea2e6b7b16\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\f31ec7d1a0d3ead70a4e90bd71c6b544\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\f31ec7d1a0d3ead70a4e90bd71c6b544\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\97199925414145cc95a11ae94ef49a7d\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\97199925414145cc95a11ae94ef49a7d\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\e08a711507521a7d2a47c15b394a5217\transformed\jetified-lifecycle-livedata-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\e08a711507521a7d2a47c15b394a5217\transformed\jetified-lifecycle-livedata-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\b454934cee93678f4ee381c434d1f7cb\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\b454934cee93678f4ee381c434d1f7cb\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\Tomaz\.gradle\caches\transforms-3\5f29811d0c835a15c6cb960bc80bd251\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\Tomaz\.gradle\caches\transforms-3\5f29811d0c835a15c6cb960bc80bd251\transformed\jetified-security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\56545f51ab14ed1915c81ff26b2ba668\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\56545f51ab14ed1915c81ff26b2ba668\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\6d689c7085e723d2351664a05595856d\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\6d689c7085e723d2351664a05595856d\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5420e7798e89edb16f49ba0e143fac3d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5420e7798e89edb16f49ba0e143fac3d\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\887e48aa02a845d4e67017898841d6b8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\887e48aa02a845d4e67017898841d6b8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\e71c1d4b003b84eadb01ef9b96ef5de1\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\e71c1d4b003b84eadb01ef9b96ef5de1\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\4812bbc203f47348d55cbc0558e08c87\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\4812bbc203f47348d55cbc0558e08c87\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\4d97ab5b4450bd24527543fc28cda95f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\4d97ab5b4450bd24527543fc28cda95f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\d3d311f2088bba6ec4b06ecb78789832\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\d3d311f2088bba6ec4b06ecb78789832\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\bb56b024af6b960041484b68d663db96\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\bb56b024af6b960041484b68d663db96\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\19159d1e060e3ffac893e1b54426a624\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\19159d1e060e3ffac893e1b54426a624\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\7b08f0ec1750b31c770dd0ad704f06bd\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\7b08f0ec1750b31c770dd0ad704f06bd\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Tomaz\Desktop\projekt_mqtt_ota\android\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\e71c1d4b003b84eadb01ef9b96ef5de1\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Tomaz\.gradle\caches\transforms-3\e71c1d4b003b84eadb01ef9b96ef5de1\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\Tomaz\.gradle\caches\transforms-3\3864df1a5be39ab03139df7c2ce61cd5\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Tomaz\.gradle\caches\transforms-3\85e27214afe8944d42717b7b6e472049\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\Tomaz\.gradle\caches\transforms-3\75945eb093eb6555c811232ba6be7835\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.example.mqttota.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.mqttota.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\Tomaz\.gradle\caches\transforms-3\5db2b505a31b793bd324959698e0065f\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Tomaz\.gradle\caches\transforms-3\776518f34c4603ef41f77eabb07b56ee\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

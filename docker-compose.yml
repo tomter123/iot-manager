@@ -1,0 +1,104 @@
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: mqtt_ota
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - ems-network
+
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - ./mosquitto/passwords.txt:/mosquitto/config/passwords.txt
+      - mqtt-data:/mosquitto/data
+      - mqtt-logs:/mosquitto/log
+    networks:
+      - ems-network
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/mqtt_ota
+      - SECRET_KEY=change-me-in-production
+      - MQTT_BROKER=mqtt
+      - MQTT_PORT=1883
+      - MQTT_ADMIN_USER=admin
+      - MQTT_ADMIN_PASS=admin123
+      - MQTT_BROKER_HOST=192.168.1.198
+      - MOSQUITTO_PASSWORD_FILE=/mosquitto/config/passwords.txt
+      - DOCKER_HOST=unix:///var/run/docker.sock
+    depends_on:
+      - db
+      - mqtt
+    ports:
+      - "8000:8000"
+    volumes:
+      - firmware-storage:/app/firmware_storage
+      - ./mosquitto/passwords.txt:/mosquitto/config/passwords.txt
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - ems-network
+    restart: unless-stopped
+
+  mqtt-subscriber:
+    build: ./backend
+    command: python -m app.mqtt_subscriber
+    environment:
+      - DATABASE_URL=postgresql://postgres:postgres@db:5432/mqtt_ota
+      - MQTT_BROKER=mqtt
+      - MQTT_PORT=1883
+      - MQTT_ADMIN_USER=admin
+      - MQTT_ADMIN_PASS=admin123
+    depends_on:
+      - db
+      - mqtt
+      - backend
+    networks:
+      - ems-network
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - ems-network
+
+  caddy:
+    image: caddy:2
+    ports:
+      - "80:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - backend
+      - frontend
+    networks:
+      - ems-network
+
+networks:
+  ems-network:
+    driver: bridge
+
+volumes:
+  db-data:
+  mqtt-data:
+  mqtt-logs:
+  firmware-storage:
+  caddy-data:
+  caddy-config:

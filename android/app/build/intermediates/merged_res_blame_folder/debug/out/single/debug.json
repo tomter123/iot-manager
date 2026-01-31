@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/menu_main_menu.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_item_provisioning.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/item_provisioning.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_fragment_device_detail.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/fragment_device_detail.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_activity_login.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_item_device.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/item_device.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_fragment_provisioning.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/fragment_provisioning.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/menu_bottom_navigation_menu.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/menu/bottom_navigation_menu.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_activity_settings.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_activity_main.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.mqttota.app-merged_res-53:/layout_fragment_devices.xml.flat",
+        "source": "com.example.mqttota.app-main-55:/layout/fragment_devices.xml"
+    }
+]

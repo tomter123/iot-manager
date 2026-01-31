@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="status_offline">#FF9E9E9E</color>
+    <color name="status_online">#FF4CAF50</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">MQTT OTA Manager</string>
+    <string name="settings">Settings</string>
+    <style name="Base.Theme.MqttOta" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/black</item>
+    </style>
+    <style name="Theme.MqttOta" parent="Base.Theme.MqttOta">
+        <item name="android:windowActionBar">true</item>
+        <item name="android:windowNoTitle">false</item>
+    </style>
+    <style name="Theme.MqttOta.NoActionBar">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
