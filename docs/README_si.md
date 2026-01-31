@@ -14,8 +14,8 @@ docker compose up --build
 ```
 
 Po zagonu:
-- Backend API bo na `http://localhost:8000` (npr. `http://localhost:8000/api/health`).
-- Frontend bo na `http://localhost:3000`.
+- Backend API bo na `http://localhost` (npr. `http://localhost/api/health`).
+- Frontend bo na `http://localhost`.
 - MQTT broker na `localhost:1883`.
 
 Avtentikacija:
@@ -23,7 +23,7 @@ Avtentikacija:
 - Gesla se hasha s `bcrypt` (passlib). Po uspešnem loginu backend vrne JWT token (preprost jose token). Frontend trenutno shranjuje token v pomnilnik (za produkcijo implementirajte varnejše shranjevanje).
 
 Klientske aplikacije:
-- Arduino: `arduino/arduino_mqtt.ino` — primer povezave do WiFi in Mosquitto brokera, ter objava heartbeat teme.
+- Arduino: `arduino/arduino_mqtt_provisioning/arduino_mqtt_provisioning.ino` — primer povezave do WiFi in Mosquitto brokera, ter objava heartbeat teme.
 - Android: `android` — minimalen skeleton. Odprite v Android Studio za nadaljnji razvoj.
 
 Naslednji koraki (predlagano):

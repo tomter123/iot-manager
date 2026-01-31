@@ -83,7 +83,7 @@ float current = (raw / 4095.0) * 3.3 * SCALE_FACTOR;
 
 ## Compiling the Sketch
 
-1. Open `arduino_mqtt.ino`
+1. Open `arduino_mqtt_provisioning/arduino_mqtt_provisioning.ino`
 2. Configure all settings (WiFi, MQTT, Backend URL)
 3. Click **Verify** to compile
 4. Click **Upload** to flash to ESP32

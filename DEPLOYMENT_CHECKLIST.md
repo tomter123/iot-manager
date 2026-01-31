@@ -29,7 +29,7 @@
 - [ ] Check logs for errors: `docker-compose logs`
 
 ### 2. Access Dashboard
-- [ ] Open http://localhost:3000
+- [ ] Open http://localhost
 - [ ] Register admin user account
 - [ ] Login successfully
 - [ ] Verify UI loads correctly
@@ -47,11 +47,11 @@
 - [ ] Verify credentials added: check passwords.txt
 
 ### 5. Configure ESP32
-- [ ] Open arduino_mqtt.ino in Arduino IDE
+- [ ] Open arduino_mqtt_provisioning.ino in Arduino IDE
 - [ ] Update WiFi credentials (SSID & password)
 - [ ] Update MQTT server IP address
 - [ ] Update MQTT username & password (from Step 3)
-- [ ] Update backend URL
+- [ ] Update backend URL (http://YOUR_SERVER_IP)
 - [ ] Adjust firmware version if needed
 - [ ] Select ESP32 board
 - [ ] Compile sketch (verify no errors)
@@ -78,10 +78,9 @@
 
 ### OTA Testing
 - [ ] Export compiled binary from Arduino IDE
-- [ ] Upload firmware via dashboard
+- [ ] Upload firmware via dashboard (Firmware tab)
 - [ ] Firmware appears in firmware list
-- [ ] Device shows "Update Available"
-- [ ] ESP32 checks for update
+- [ ] Trigger OTA from device detail (Start OTA Window)
 - [ ] ESP32 downloads firmware
 - [ ] ESP32 installs firmware
 - [ ] ESP32 reboots with new version
@@ -109,7 +108,7 @@
 - [ ] Change MQTT admin credentials
 - [ ] Update mosquitto passwords.txt
 - [ ] Remove default/test accounts
-- [ ] Enable HTTPS for web interface
+- [ ] Enable HTTPS for web interface (optional)
 - [ ] Enable TLS for MQTT (port 8883)
 - [ ] Configure firewall rules
 - [ ] Disable unnecessary ports
@@ -242,7 +241,7 @@ System is ready for production when:
 - Structure: [STRUCTURE.md](STRUCTURE.md)
 - Arduino Guide: [arduino/README.md](arduino/README.md)
 - MQTT Guide: [mosquitto/README.md](mosquitto/README.md)
-- API Docs: http://localhost:8000/docs
+- API Docs: http://localhost/docs
 
 ## Emergency Contacts
 

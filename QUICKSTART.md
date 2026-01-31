@@ -18,7 +18,7 @@ All services should show "Up" status.
 
 ### Step 2: Access Dashboard (1 min)
 
-1. Open browser: http://localhost:3000
+1. Open browser: http://localhost
 2. Click "Register"
 3. Create account: username + password
 4. Click "Login"
@@ -65,7 +65,7 @@ docker exec -it $CONTAINER kill -HUP 1
    - Go to **Tools → Manage Libraries**
    - Install: `PubSubClient`, `ArduinoJson`
 
-3. Open: `arduino/arduino_mqtt.ino`
+3. Open: `arduino/arduino_mqtt_provisioning/arduino_mqtt_provisioning.ino`
 
 4. Update these lines:
 ```cpp
@@ -78,8 +78,8 @@ const char* mqtt_server = "192.168.1.XXX";  // Your computer's IP
 const char* mqtt_user = "device_xxxxx";     // From Step 3
 const char* mqtt_pass = "xxxxxxxxxxxxxxxx"; // From Step 3
 
-// Backend
-const char* backend_url = "http://192.168.1.XXX:8000";  // Your computer's IP
+// Backend (Caddy reverse proxy)
+const char* backend_url = "http://192.168.1.XXX";  // Your computer's IP
 ```
 
 5. Find your computer's IP:
@@ -105,11 +105,11 @@ const char* backend_url = "http://192.168.1.XXX:8000";  // Your computer's IP
 Your ESP32 is now:
 - ✅ Sending telemetry data every 5 seconds
 - ✅ Reporting status every 30 seconds
-- ✅ Checking for OTA updates every 5 minutes
+- ✅ Ready for device-triggered OTA updates
 
-## 📤 Uploading Firmware (Optional)
+## 📤 Uploading Firmware + Triggering OTA
 
-To test OTA updates:
+To perform OTA updates:
 
 1. In Arduino IDE:
    - Go to **Sketch → Export compiled Binary**
@@ -119,9 +119,12 @@ To test OTA updates:
    - Click **"Firmware"** tab
    - Upload the `.bin` file
    - Enter version: `1.0.1`
-   - Click **"Upload Firmware"**
+   - (Optional) mark as **latest**
 
-3. Device will automatically detect and install update!
+3. Trigger OTA:
+   - Go to **Devices** → select a device
+   - Click **Start OTA Window**
+   - Device downloads firmware from the server and updates itself
 
 ## 🔧 Troubleshooting
 
@@ -143,9 +146,9 @@ To test OTA updates:
 
 ## 📊 System URLs
 
-- **Dashboard**: http://localhost:3000
-- **API Docs**: http://localhost:8000/docs
-- **Backend Health**: http://localhost:8000/api/health
+- **Dashboard**: http://localhost
+- **API Docs**: http://localhost/docs
+- **Backend Health**: http://localhost/api/health
 - **PostgreSQL**: localhost:5432
 - **MQTT Broker**: localhost:1883
 
@@ -169,7 +172,7 @@ The Android app in `android/` folder can be developed to:
 Check:
 1. [Full Documentation](README.md)
 2. Container logs: `docker-compose logs -f`
-3. API documentation: http://localhost:8000/docs
+3. API documentation: http://localhost/docs
 4. MQTT test: `mosquitto_sub -h localhost -t 'devices/#' -u admin -P admin123`
 
 ## 🎯 Next Steps

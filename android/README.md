@@ -38,11 +38,11 @@ Android Studio will automatically sync Gradle dependencies. If not:
 
 On first launch:
 1. Click **Server Settings** button on login screen
-2. Enter your backend server URL (e.g., `http://192.168.1.198:8000`)
+2. Enter your backend server URL (e.g., `http://192.168.1.198`)
 3. Click **Save**
 4. Return to login screen
 
-**Default Server URL**: `http://192.168.1.198:8000`
+**Default Server URL**: `http://192.168.1.198`
 
 ### 4. Build & Run
 

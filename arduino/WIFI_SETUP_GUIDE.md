@@ -59,7 +59,7 @@ Web server started
 
 1. **WiFi Network** - Dropdown shows available networks (auto-scanned)
 2. **Password** - Enter your WiFi password
-3. **Backend Server** - Default: `http://192.168.1.100:8000` (update if needed)
+3. **Backend Server** - Default: `http://192.168.1.100` (update if needed)
 4. Click **"Connect"**
 
 **Page shows:**
@@ -87,7 +87,7 @@ Requesting provisioning...
 
 **In Web Dashboard:**
 
-1. Login at `http://your-server:3000`
+1. Login at `http://your-server`
 2. Username: `admin` / Password: `admin`
 3. Go to **"Provisioning"** tab
 4. You'll see your device:
@@ -151,7 +151,7 @@ const char* ap_password = "12345678";           // Your custom password (min 8 c
 
 **Option 2:** In code before uploading:
 ```cpp
-const char* backend_url = "http://192.168.1.100:8000";  // Your server
+const char* backend_url = "http://192.168.1.100";  // Your server
 ```
 
 ## Reset to Factory

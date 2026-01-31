@@ -18,12 +18,11 @@ A comprehensive Energy Management System for monitoring ESP32-based power meters
 - 5-second telemetry intervals
 - Dashboard with live metrics
 
-### 🔄 OTA Firmware Updates
-- Upload and manage firmware versions
-- Firmware version history
-- Automatic update detection
-- Secure firmware distribution
-- ESP32 automatic update checking
+### 🔄 OTA Firmware Updates (HTTP, device-triggered)
+- Upload and manage firmware (.bin)
+- Firmware version history and “latest” marker
+- Device-specific OTA trigger via MQTT
+- ESP32 downloads firmware from server and updates itself
 
 ### 🔐 Security
 - Per-device MQTT authentication
@@ -90,12 +89,13 @@ docker-compose up -d
 This will start:
 - PostgreSQL database (port 5432)
 - Mosquitto MQTT broker (port 1883)
-- FastAPI backend (port 8000)
+- FastAPI backend (port 8000, internal)
 - MQTT subscriber service
-- React frontend (port 3000)
+- React frontend (port 3000, internal)
+- Caddy reverse proxy (port 80, public entrypoint)
 
 3. **Access the dashboard**
-- Open http://localhost:3000
+- Open http://localhost
 - Register a new user account
 - Login to access the dashboard
 
@@ -107,7 +107,7 @@ This will start:
    - Save the generated MQTT credentials
 
 2. **Configure ESP32**
-   - Open `arduino/arduino_mqtt.ino`
+  - Open `arduino/arduino_mqtt_provisioning/arduino_mqtt_provisioning.ino`
    - Update WiFi credentials:
      ```cpp
      const char* ssid = "YOUR_SSID";
@@ -121,7 +121,7 @@ This will start:
      ```
    - Update backend URL:
      ```cpp
-     const char* backend_url = "http://YOUR_SERVER_IP:8000";
+     const char* backend_url = "http://YOUR_SERVER_IP";
      ```
 
 3. **Add MQTT Credentials to Broker**
@@ -157,15 +157,16 @@ This will start:
 
 ### Firmware Endpoints
 
-- `POST /api/firmware/upload` - Upload firmware
-- `GET /api/firmware` - List all firmware versions
-- `GET /api/firmware/latest` - Get latest firmware info
-- `GET /api/firmware/download/{version}` - Download firmware
+- `POST /api/firmware/upload` - Upload firmware (.bin)
+- `GET /api/firmware` - List all firmware
+- `GET /api/firmware/{id}/download` - Download firmware
 - `DELETE /api/firmware/{id}` - Delete firmware
+- `PATCH /api/firmware/{id}/set-latest` - Mark as latest
 
-### OTA Endpoints
+### OTA Endpoints (device-specific)
 
-- `GET /api/ota/check?mac={mac}&current_version={version}` - Check for updates
+- `POST /api/devices/{id}/ota/start` - Trigger OTA (optional `firmware_id`)
+- `POST /api/devices/{id}/ota/stop` - Cancel OTA
 
 ## MQTT Topics
 
@@ -185,18 +186,27 @@ Device topics use MAC address as identifier:
   ```json
   {
     "status": "online",
-    "ip": "192.168.1.100",
-    "rssi": -45
+    "private_ip": "192.168.1.100",
+    "public_ip": "203.0.113.10",
+    "rssi": -45,
+    "ota": "idle"
   }
   ```
 
 - `devices/{MAC}/info` - Device information
   ```json
   {
-    "firmware_version": "1.0.0",
+    "firmware": "1.0.0",
     "mac": "AABBCCDDEEFF",
-    "chip_id": 12345,
-    "free_heap": 123456
+    "private_ip": "192.168.1.100"
+  }
+  ```
+
+- `devices/{MAC}/ota` - OTA command (JSON)
+  ```json
+  {
+    "command": "start",
+    "firmware_url": "http://YOUR_SERVER_IP/api/firmware/123/download"
   }
   ```
 
@@ -262,7 +272,7 @@ Device topics use MAC address as identifier:
 1. Change `SECRET_KEY` in docker-compose.yml
 2. Change MQTT admin credentials
 3. Use strong PostgreSQL passwords
-4. Enable HTTPS/TLS for web and MQTT
+4. Enable HTTPS/TLS for web and MQTT (optional)
 5. Use proper firewall rules
 6. Regular security updates
 
@@ -288,7 +298,7 @@ Device topics use MAC address as identifier:
 
 ### Dashboard Not Loading
 1. Check all containers are running: `docker ps`
-2. Verify backend is accessible: `curl http://localhost:8000/api/health`
+2. Verify backend is accessible: `curl http://localhost/api/health`
 3. Check frontend container logs: `docker logs <frontend_container>`
 
 ## Development

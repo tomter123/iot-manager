@@ -20,13 +20,11 @@ A **complete Energy Management System (EMS)** for monitoring ESP32-based power m
    - Dashboard visualization with current readings
    - Telemetry history table (last 50 readings)
 
-3. **OTA Firmware Management**
+3. **OTA Firmware Management (HTTP, device-triggered)**
    - Web-based firmware upload (.bin files)
-   - Firmware version history
-   - Automatic update detection
-   - Secure firmware storage
-   - ESP32 automatic checking (every 5 minutes)
-   - HTTP-based firmware download
+   - Firmware version history + latest marker
+   - Device-specific OTA trigger via MQTT
+   - ESP32 downloads firmware from server (HTTP)
    - Automatic installation and reboot
 
 4. **MQTT Communication**
@@ -68,7 +66,7 @@ A **complete Energy Management System (EMS)** for monitoring ESP32-based power m
 - ✅ `frontend/src/App.css` - Full styling (600+ lines)
 
 ### Arduino (ESP32)
-- ✅ `arduino/arduino_mqtt.ino` - Complete firmware (400+ lines)
+- ✅ `arduino/arduino_mqtt_provisioning/arduino_mqtt_provisioning.ino` - Complete firmware (700+ lines)
   - WiFi connectivity
   - MQTT publishing
   - OTA updates
@@ -175,24 +173,25 @@ A **complete Energy Management System (EMS)** for monitoring ESP32-based power m
 **Firmware:**
 - POST `/api/firmware/upload` - Upload firmware
 - GET `/api/firmware` - List firmware
-- GET `/api/firmware/latest` - Get latest
-- GET `/api/firmware/download/{version}` - Download
+- GET `/api/firmware/{id}/download` - Download
 - DELETE `/api/firmware/{id}` - Delete firmware
+- PATCH `/api/firmware/{id}/set-latest` - Mark latest
 
-**OTA:**
-- GET `/api/ota/check` - Check for updates
+**OTA (device-specific):**
+- POST `/api/devices/{id}/ota/start` - Trigger OTA (optional `firmware_id`)
+- POST `/api/devices/{id}/ota/stop` - Cancel OTA
 
 ## 📡 MQTT Topics
 
 - `devices/{MAC}/telemetry` - Sensor data
 - `devices/{MAC}/status` - Online/offline status
 - `devices/{MAC}/info` - Device information
-- `devices/{MAC}/ota` - OTA commands
+- `devices/{MAC}/ota` - OTA commands (JSON with firmware URL)
 
 ## 🚀 How to Use
 
 1. **Start System**: `docker-compose up -d`
-2. **Access Dashboard**: http://localhost:3000
+2. **Access Dashboard**: http://localhost
 3. **Register Account**: Create user in dashboard
 4. **Add Device**: Register ESP32 with MAC address
 5. **Get Credentials**: Save MQTT username/password
@@ -300,7 +299,7 @@ The system is fully functional and ready for deployment. All core requirements h
 **🚀 Ready to launch your Energy Management System!**
 
 Start with: `docker-compose up -d`  
-Dashboard: http://localhost:3000  
-API Docs: http://localhost:8000/docs  
+Dashboard: http://localhost  
+API Docs: http://localhost/docs  
 
 **Good luck with your project! 🎉**

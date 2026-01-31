@@ -5,6 +5,7 @@ projekt_mqtt_ota/
 ├── README.md                          # Main documentation
 ├── QUICKSTART.md                      # Quick setup guide
 ├── docker-compose.yml                 # Docker orchestration
+├── Caddyfile                           # Reverse proxy (port 80)
 ├── mqtt_credentials.sh                # MQTT credential helper (Linux/Mac)
 ├── mqtt_credentials.bat               # MQTT credential helper (Windows)
 │
@@ -20,7 +21,7 @@ projekt_mqtt_ota/
 │
 ├── arduino/                           # ESP32 firmware
 │   ├── README.md                      # Arduino setup guide
-│   └── arduino_mqtt.ino              # Main ESP32 sketch
+│   └── arduino_mqtt_provisioning/     # Main ESP32 sketch folder
 │
 ├── backend/                           # Python FastAPI backend
 │   ├── Dockerfile                     # Backend container config
@@ -79,7 +80,7 @@ projekt_mqtt_ota/
 - `/api/auth/*` - User authentication
 - `/api/devices/*` - Device management
 - `/api/firmware/*` - Firmware upload/download
-- `/api/ota/*` - OTA update checks
+- `/api/devices/{id}/ota/*` - Device OTA trigger
 
 ### Frontend (`/frontend`)
 
@@ -101,7 +102,7 @@ projekt_mqtt_ota/
 **Purpose**: ESP32 firmware for power meter monitoring
 
 **Key Files**:
-- `arduino_mqtt.ino`: Complete ESP32 sketch
+- `arduino_mqtt_provisioning.ino`: Complete ESP32 sketch
 
 **Features**:
 - WiFi connectivity
@@ -143,16 +144,16 @@ ESP32 → MQTT Broker → MQTT Subscriber → PostgreSQL → REST API → Dashbo
 5. Dashboard fetches via REST API
 6. Displays in real-time
 
-### OTA Update Flow
+### OTA Update Flow (device-triggered)
 ```
-Dashboard → Upload Firmware → Backend Storage → ESP32 Check → Download → Install
+Dashboard → Upload Firmware → Trigger OTA → MQTT Command → ESP32 Download → Install
 ```
 
 1. User uploads .bin file via dashboard
 2. Backend stores in `/app/firmware_storage`
-3. Marks devices as "update needed"
-4. ESP32 checks `/api/ota/check` every 5 minutes
-5. If update available, downloads firmware
+3. User triggers OTA for a specific device
+4. Backend sends MQTT message with firmware URL
+5. ESP32 downloads firmware via HTTP
 6. Installs and reboots
 
 ### Device Registration Flow
@@ -199,8 +200,9 @@ Dashboard → REST API → Database → Generate MQTT Credentials → User Confi
 
 ## Ports
 
-- `3000`: Frontend web dashboard
-- `8000`: Backend REST API
+- `80`: Web dashboard + API (Caddy reverse proxy)
+- `3000`: Frontend (internal)
+- `8000`: Backend REST API (internal)
 - `5432`: PostgreSQL database
 - `1883`: MQTT broker
 - `9001`: MQTT WebSocket (if enabled)
