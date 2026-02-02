@@ -1,64 +1,68 @@
-# Database Schema - EMS System
+# Database Schema - EMS MQTT OTA System
 
 ## Entity Relationship Diagram (ERD)
 
 ```
-┌─────────────────────┐
-│       users         │
-├─────────────────────┤
-│ id (PK)             │
-│ username (UNIQUE)   │
-│ hashed_password     │
-│ is_admin            │
-└─────────────────────┘
+┌─────────────────────────┐
+│       users             │
+├─────────────────────────┤
+│ id (PK)                 │
+│ username (UNIQUE)       │
+│ hashed_password         │
+│ is_admin                │
+└─────────────────────────┘
 
 
-┌──────────────────────────┐
-│        devices           │
-├──────────────────────────┤
-│ id (PK)                  │
-│ mac_address (UNIQUE)     │
-│ name                     │
-│ ip_address               │
-│ mqtt_username (UNIQUE)   │
-│ mqtt_password            │
-│ firmware_version         │
-│ is_online                │
-│ last_seen                │
-│ update_needed            │
-│ created_at               │
-└──────────────────────────┘
+┌────────────────────────────────────┐
+│           devices                  │
+├────────────────────────────────────┤
+│ id (PK)                            │
+│ mac_address (UNIQUE)               │
+│ name                               │
+│ ip_address                         │
+│ private_ip                         │
+│ public_ip                          │
+│ mqtt_username (UNIQUE)             │
+│ mqtt_password                      │
+│ firmware_version                   │
+│ is_online                          │
+│ last_seen                          │
+│ update_needed                      │
+│ provisioning_status                │
+│ created_at                         │
+└────────────────────────────────────┘
             │
             │ 1:N
-            │
+            │ (back_populates)
             ▼
-┌──────────────────────────┐
-│      telemetry           │
-├──────────────────────────┤
-│ id (PK)                  │
-│ device_id (FK)           │──┐
-│ timestamp                │  │
-│ voltage                  │  │
-│ current                  │  │
-│ power                    │  │
-└──────────────────────────┘  │
-                              │
-        Foreign Key───────────┘
-        devices.id
+┌────────────────────────────────────┐
+│         telemetry                  │
+├────────────────────────────────────┤
+│ id (PK)                            │
+│ device_id (FK) ──────┐             │
+│ timestamp (indexed)  │             │
+│ voltage              │             │
+│ current              │             │
+│ power                │             │
+└────────────────────────────────────┘
+                       │
+            Foreign Key│
+                       ▼
+                   devices.id
 
 
-┌──────────────────────────┐
-│       firmware           │
-├──────────────────────────┤
-│ id (PK)                  │
-│ version (UNIQUE)         │
-│ filename                 │
-│ file_path                │
-│ file_size                │
-│ description              │
-│ uploaded_at              │
-│ is_latest                │
-└──────────────────────────┘
+┌────────────────────────────────────┐
+│       firmware                     │
+├────────────────────────────────────┤
+│ id (PK)                            │
+│ version (UNIQUE, indexed)          │
+│ filename                           │
+│ file_path                          │
+│ file_size                          │
+│ description                        │
+│ uploaded_at                        │
+│ is_latest                          │
+└────────────────────────────────────┘
 ```
 
 ## Table Descriptions
@@ -82,19 +86,22 @@
 ### 2. devices
 **Purpose**: Store registered ESP32 devices and their configuration
 
-| Column           | Type      | Constraints              | Description                           |
-|------------------|-----------|-------------------------|---------------------------------------|
-| id               | INTEGER   | PRIMARY KEY             | Auto-incrementing ID                  |
-| mac_address      | STRING    | UNIQUE, NOT NULL        | Device MAC address                    |
-| name             | STRING    | NULLABLE                | User-friendly device name             |
-| ip_address       | STRING    | NULLABLE                | Current IP address                    |
-| mqtt_username    | STRING    | UNIQUE, NOT NULL        | Unique MQTT username                  |
-| mqtt_password    | STRING    | NOT NULL                | MQTT password (plain text)            |
-| firmware_version | STRING    | NULLABLE                | Current firmware version              |
-| is_online        | BOOLEAN   | DEFAULT FALSE           | Online/offline status                 |
-| last_seen        | DATETIME  | NULLABLE                | Last communication timestamp          |
-| update_needed    | BOOLEAN   | DEFAULT FALSE           | Firmware update available flag        |
-| created_at       | DATETIME  | DEFAULT CURRENT_TIME    | Device registration timestamp         |
+| Column               | Type      | Constraints              | Description                           |
+|----------------------|-----------|-------------------------|---------------------------------------|
+| id                   | INTEGER   | PRIMARY KEY             | Auto-incrementing ID                  |
+| mac_address          | STRING    | UNIQUE, NOT NULL        | Device MAC address                    |
+| name                 | STRING    | NULLABLE                | User-friendly device name             |
+| ip_address           | STRING    | NULLABLE                | Current IP address                    |
+| private_ip           | STRING    | NULLABLE                | Private network IP address            |
+| public_ip            | STRING    | NULLABLE                | Public IP address                     |
+| mqtt_username        | STRING    | UNIQUE, NULLABLE        | Unique MQTT username                  |
+| mqtt_password        | STRING    | NULLABLE                | MQTT password (plain text)            |
+| firmware_version     | STRING    | NULLABLE                | Current firmware version              |
+| is_online            | BOOLEAN   | DEFAULT FALSE           | Online/offline status                 |
+| last_seen            | DATETIME  | NULLABLE                | Last communication timestamp          |
+| update_needed        | BOOLEAN   | DEFAULT FALSE           | Firmware update available flag        |
+| provisioning_status  | STRING    | DEFAULT 'pending'       | Status: pending, approved, rejected   |
+| created_at           | DATETIME  | DEFAULT CURRENT_TIME    | Device registration timestamp         |
 
 **Indexes**: 
 - PRIMARY KEY on `id`
